@@ -1,0 +1,13 @@
+.nav-items {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.nav-items a {
+    text-decoration: none;
+}
+
+.nav-items a.active {
+    text-decoration: underline;
+
+}
